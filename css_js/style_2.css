@@ -50,6 +50,7 @@ a {
 .donne-card img {
 	border-radius: 15px;
 	width: 100%;
+	max-height: 150px;
 }
 
 /* =========================
@@ -453,7 +454,7 @@ a {
 }
 
 .card-footer span {
-    color: #858e9e;
+    color: #1e6fff;
     font-size: 11px;
 }
 
@@ -549,7 +550,7 @@ footer {
 
 .footer-content {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 50px;
     padding-bottom: 50px;
 }

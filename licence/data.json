@@ -1,4 +1,44 @@
 {
-	"key": "l",
-	"dataClass": []
+    "key": "l",
+    "dataClass": [
+        {
+            "title": "Résultats Définitifs Licence d'Excellence FEG Nador 2026-2027",
+            "dire": "ltr",
+            "ville": "Nador",
+            "filter_ville": "Nador",
+            "university": "FEG",
+            "filter_university": "FEG",
+            "public": "17/11/2026",
+            "limite_ins": "Définitifs",
+            "title_sec": "Résultats de définitifs",
+            "img": "ima/FEG_nador.png",
+            "url": "page/resultats-definitifs-licence-dexcellence-feg-nador-2026-2027.html"
+        },
+        {
+            "title": "Résultats Définitifs Licence d'Excellence FEG Béni Mellal 2026-2027",
+            "dire": "ltr",
+            "ville": "Béni Mellal",
+            "filter_ville": "Béni Mellal",
+            "university": "FEG",
+            "filter_university": "FEG",
+            "public": "17/11/2026",
+            "limite_ins": "Définitifs",
+            "title_sec": "Résultats de Définitifs",
+            "img": "ima/FEG_Beni_Mellal.png",
+            "url": "page/resultats-definitifs-licence-dexcellence-feg-beni-mellal-2026-2027.html"
+        },
+        {
+            "title": "Résultats Présélection Licence d'Excellence Faculté Chariaa Fès 2026-2027",
+            "dire": "ltr",
+            "ville": "Fès",
+            "filter_ville": "Fès",
+            "university": "Chariaa",
+            "filter_university": "Chariaa",
+            "public": "17/11/2026",
+            "limite_ins": "Présélection",
+            "title_sec": "Résultats de présélection",
+            "img": "ima/CHARIAA_FES.png",
+            "url": "page/resultats-preselection-licence-dexcellence-faculte-chariaa-fes-2026-2027.html"
+        }
+    ]
 }

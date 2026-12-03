@@ -1,18 +1,18 @@
 {
-	"key": "c",
-	"dataClass": [
-	{
-		"title": "Concours de Recrutement Collectivités Territoriales 2026",
-		"dire": "ltr",
-		"ville": "16 ville",
-		"filter_ville": "Casablanca,Rabat",
-		"university": "Collectivités Territoriales",
-		"filter_university": "Collectivités Territoriales",
-		"public": "29/10/2026",
-		"limite_ins": "20/11/2026",
-		"title_sec": "Date limite d'inscription: 20/11/2026",
-		"img": "ima/RCT.webp",
-		"url": "page/Concours de Recrutement Collectivités Territoriales 2026.html"
-	}
-	]
+    "key": "c",
+    "dataClass": [
+        {
+            "title": "Recrutement des Releveurs de Compteurs d'eau",
+            "dire": "ltr",
+            "ville": "2 ville",
+            "filter_ville": "Essaouira, El kelaa des sraghna",
+            "university": "Offres d'emploi",
+            "filter_university": "Offres d'emploi",
+            "public": "09/11/2026",
+            "limite_ins": "autre",
+            "title_sec": "",
+            "img": "ima/Recrutement des Releveurs de Compteurs d'eau.webp",
+            "url": "page/recrutement-des-releveurs-de-compteurs-deau.html"
+        }
+    ]
 }
