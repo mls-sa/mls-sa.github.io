@@ -220,6 +220,12 @@ button:focus-visible {
 	line-height: 1.95;
 }
 
+.des code {
+	padding: 0 4px;
+	background: #e5e5e5;
+	border-radius: 4px;
+}
+
 
 /* =========================================================
    4. INFORMATION BOXES
@@ -708,7 +714,6 @@ footer #contact p {
 	background: white;
 	border: 1px solid #e8edf3;
 	border-radius: 9px;
-	color: #34495e;
 	transition: 0.25s;
 }
 

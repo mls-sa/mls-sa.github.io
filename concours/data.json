@@ -2,17 +2,17 @@
     "key": "c",
     "dataClass": [
         {
-            "title": "Recrutement des Releveurs de Compteurs d'eau",
+            "title": "Recrutement d'un administrateur de 2e grade à la Maison de l'Artisan",
             "dire": "ltr",
-            "ville": "2 ville",
-            "filter_ville": "Essaouira, El kelaa des sraghna",
-            "university": "Offres d'emploi",
-            "filter_university": "Offres d'emploi",
-            "public": "09/11/2026",
-            "limite_ins": "autre",
-            "title_sec": "",
-            "img": "ima/Recrutement des Releveurs de Compteurs d'eau.webp",
-            "url": "page/recrutement-des-releveurs-de-compteurs-deau.html"
+            "ville": "Rabat",
+            "filter_ville": "Rabat",
+            "university": "Ministère du Tourisme, de l'Artisanat et de l'Économie Solidaire",
+            "filter_university": "MTAES",
+            "public": "08/12/2026",
+            "limite_ins": "2026-11-26",
+            "title_sec": "Date limite d'inscription: 2026-11-26",
+            "img": "ima/hirafi_maroc.jpeg",
+            "url": "page/recrutement-dun-administrateur-de-2e-grade-a-la-maison-de-lartisan.html"
         }
     ]
 }

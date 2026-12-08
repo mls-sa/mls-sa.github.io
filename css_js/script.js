@@ -4,7 +4,7 @@
 document.addEventListener("selectstart", function(e){e.preventDefault();});
 
 const container = document.getElementById("donnesContainer");
-const ITEMS_PER_PAGE = 6;
+const ITEMS_PER_PAGE = 9;
 
 let currentPage = 1;
 let currentdata = [];
@@ -197,19 +197,14 @@ function filterDonne() {
     const filtered = listData.filter(dataClass => {
 
         const title = dataClass.title.toLowerCase();
-
         const matchesSearch = title.includes(searchValue);
+        const matchesUniversity = universityValue === "" || dataClass.filter_university === universityValue;
 
-        const matchesUniversity =
-            universityValue === "" ||
-            dataClass.filter_university === universityValue;
-
-        const matchesCity =
-			cityValue === "" || (dataClass.filter_ville || "")
-			.split(",")
-			.map(city => city.trim())
-			.includes(cityValue);
-
+		if (dataClass.filter_ville === "all") return true;
+		
+        const filterCities = (dataClass.filter_ville || "").split(",").map(city => city.trim());
+		const matchesCity = cityValue === "" || filterCities.some(value => value === cityValue || (regions[value] || []).includes(cityValue));
+		
         return (
             matchesSearch &&
             matchesUniversity &&
@@ -359,3 +354,153 @@ document.querySelectorAll(".nav a").forEach(link => {
 	});
 
 });
+
+const regions = {
+  "Tanger-Tétouan-Al Hoceïma": [
+    "Tanger",
+    "Tétouan",
+    "Al Hoceïma",
+    "Chefchaouen",
+    "Larache",
+    "Ksar El Kébir",
+    "Ouezzane",
+    "Asilah",
+    "M'diq",
+    "Fnideq",
+    "Martil",
+    "Targuist",
+    "Imzouren",
+    "Bni Bouayach",
+    "Oued Laou"
+  ],
+  "L'Oriental": [
+    "Oujda",
+    "Nador",
+    "Berkane",
+    "Taourirt",
+    "Guercif",
+    "Driouch",
+    "Figuig",
+    "Bouarfa",
+    "Saïdia",
+    "Zaïo",
+    "El Aïoun Sidi Mellouk",
+    "Ahfir",
+    "Beni Ansar",
+    "Selouane"
+  ],
+  "Fès-Meknès": [
+    "Fès",
+    "Meknès",
+    "Ifrane",
+    "Azrou",
+    "Sefrou",
+    "Taza",
+    "Taounate",
+    "Boulemane",
+    "El Hajeb",
+    "Missour",
+    "Moulay Yacoub",
+    "Outat El Haj",
+    "El Menzel"
+  ],
+  "Rabat-Salé-Kénitra": [
+    "Rabat",
+    "Salé",
+    "Kénitra",
+    "Khémisset",
+    "Tiflet",
+    "Sidi Kacem",
+    "Sidi Slimane",
+    "Souk El Arbaa",
+    "Rommani",
+    "Skhirat",
+    "Témara",
+    "Aïn El Aouda"
+  ],
+  "Béni Mellal-Khénifra": [
+    "Béni Mellal",
+    "Khénifra",
+    "Khouribga",
+    "Fquih Ben Salah",
+    "Azilal",
+    "Kasba Tadla",
+    "Oued Zem",
+    "Bejaâd",
+    "Demnate",
+    "M'rirt",
+    "Zaouiat Cheikh"
+  ],
+  "Casablanca-Settat": [
+    "Casablanca",
+    "Mohammedia",
+    "El Jadida",
+    "Settat",
+    "Berrechid",
+    "Benslimane",
+    "Nouaceur",
+    "Médiouna",
+    "Azemmour",
+    "Bir Jdid",
+    "Had Soualem",
+    "El Gara",
+    "Sidi Bennour"
+  ],
+  "Marrakech-Safi": [
+    "Marrakech",
+    "Safi",
+    "Essaouira",
+    "El Kelaâ des Sraghna",
+    "Chichaoua",
+    "Ben Guerir",
+    "Youssoufia",
+    "Tahannaout",
+    "Aït Ourir",
+    "Amizmiz",
+    "Tamansourt"
+  ],
+  "Drâa-Tafilalet": [
+    "Errachidia",
+    "Ouarzazate",
+    "Tinghir",
+    "Zagora",
+    "Midelt",
+    "Rissani",
+    "Erfoud",
+    "Boumalne Dadès",
+    "Goulmima",
+    "Tinejdad",
+    "Alnif"
+  ],
+  "Souss-Massa": [
+    "Agadir",
+    "Inezgane",
+    "Aït Melloul",
+    "Taroudant",
+    "Tiznit",
+    "Tata",
+    "Biougra",
+    "Ouled Teïma",
+    "Tafraout",
+    "Aït Baha",
+    "Lqliâa"
+  ],
+  "Guelmim-Oued Noun": [
+    "Guelmim",
+    "Sidi Ifni",
+    "Tan-Tan",
+    "Assa",
+    "Zag",
+    "El Ouatia"
+  ],
+  "Laâyoune-Sakia El Hamra": [
+    "Laâyoune",
+    "El Marsa",
+    "Es-Semara",
+    "Boujdour"
+  ],
+  "Dakhla-Oued Ed-Dahab": [
+    "Dakhla",
+    "Aousserd"
+  ]
+};
