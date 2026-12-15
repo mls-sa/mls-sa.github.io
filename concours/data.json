@@ -2,6 +2,19 @@
     "key": "c",
     "dataClass": [
         {
+            "title": "لوائح الانتقاء الأولي ومواعيد ومراكز الاختبارات الشفوية",
+            "dire": "rtl",
+            "ville": "Toutes les régions",
+            "filter_ville": "all",
+            "university": "Concours de Recrutement",
+            "filter_university": "Concours de Recrutement",
+            "public": "15/12/2026",
+            "limite_ins": "Présélection",
+            "title_sec": "Résultats de présélection",
+            "img": "ima/taalim.jpeg",
+            "url": "page/listes-de-preselection-dates-et-lieux-des-epreuves-orales.html"
+        },
+        {
             "title": "Offre de Recrutement SONACOS : Aide Magasinier (03 Postes)",
             "dire": "ltr",
             "ville": "3 villes",
