@@ -20,10 +20,10 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-	-webkit-user-select: none;
-	-moz-user-select: none;
-	-ms-user-select: none;
-	user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
 }
 
 html {
@@ -33,7 +33,7 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: radial-gradient( ellipse at 50% 0%, rgba(37, 99, 235, 0.07), transparent 55% ), #f8fafc;
+    background: radial-gradient(ellipse at 50% 0%, rgba(37, 99, 235, 0.07), transparent 55%), #f8fafc;
     color: var(--text);
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
@@ -65,8 +65,8 @@ button:focus-visible {
 }
 
 .container {
-    width: min(1150px, 92%);
-    margin-inline: auto;
+    width: min(1200px, 90%);
+    margin: auto;
 }
 
 
@@ -145,10 +145,11 @@ button:focus-visible {
 
 
 /* =========================================================
-   3. MASTER DETAILS PAGE
+   3. DETAILS PAGE
 ========================================================= */
 
 .details-page {
+    width: 100%;
     padding: 55px 0 85px;
 }
 
@@ -167,10 +168,9 @@ button:focus-visible {
     max-width: 780px;
     margin: 0 auto 28px;
     color: var(--text);
-    font-size: clamp(27px, 4vw, 39px);
-    /*! font-weight: 800; */
-    line-height: 1.3;
-    letter-spacing: -1px;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    line-height: 1.35;
     text-align: center;
     overflow-wrap: anywhere;
 }
@@ -193,7 +193,7 @@ button:focus-visible {
     padding-left: 15px;
     color: var(--text);
     font-size: 23px;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.4;
 }
 
@@ -215,15 +215,18 @@ button:focus-visible {
 }
 
 .des {
-	color: #596579;
-	font-size: 15px;
-	line-height: 1.95;
+    color: #596579;
+    font-size: 15px;
+    line-height: 1.95;
 }
 
 .des code {
-	padding: 0 4px;
-	background: #e5e5e5;
-	border-radius: 4px;
+    padding: 2px 6px;
+    background: #eef2f7;
+    color: var(--text);
+    border-radius: 5px;
+    direction: ltr;
+    unicode-bidi: isolate;
 }
 
 
@@ -283,6 +286,54 @@ button:focus-visible {
    5. RESULTS & USEFUL LINKS
 ========================================================= */
 
+.cond {
+    margin: 14px 0;
+}
+
+.cond h3 {
+    border-bottom: 1px solid var(--border);
+    padding: 8px 6px;
+    font-size: 18px;
+    color: var(--text);
+}
+
+.cond h4 {
+    color: #245b8e;
+    font-size: 14px;
+    margin: 18px 0 12px;
+    padding: 10px 14px;
+    border-left: 4px solid #2874b9;
+    background: #f1f6fc;
+    border-radius: 6px;
+}
+
+.cond ul {
+    padding: 0;
+    margin: 10px 0;
+    list-style: none;
+}
+
+.cond ul > a {
+    display: block;
+}
+
+.cond ul li {
+    position: relative;
+    margin: 10px 0;
+    padding: 13px 16px;
+    background: var(--white);
+    border: 1px solid #e8edf3;
+    border-radius: 10px;
+    font-weight: 600;
+    color: var(--text);
+    transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.cond ul li:hover {
+    background: #f0f6fc;
+    border-color: #b8d4ed;
+    transform: translateX(3px);
+}
 
 .details-card li a:focus-visible {
     border-radius: 12px;
@@ -365,8 +416,62 @@ button:focus-visible {
     font-size: 14px;
 }
 
+
 /* =========================================================
-   8. FOOTER
+   8. AD LAYOUT
+========================================================= */
+
+.details-layout {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) minmax(0, 920px) minmax(150px, 1fr);
+    align-items: start;
+    gap: 20px;
+    width: 100%;
+}
+
+.details-layout .details-card {
+    width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.side-ad {
+    min-width: 0;
+    text-align: center;
+    position: sticky;
+    z-index: 900;
+    top: 100px;
+}
+
+.ad-label {
+    margin-bottom: 8px;
+    color: #8a8a8a;
+    font-size: 12px;
+    text-align: center;
+}
+
+.side-ad .adsbygoogle {
+    width: 100%;
+    min-height: 250px;
+}
+
+.mobile-ad {
+    display: none;
+    margin: 26px 0;
+    padding: 15px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    text-align: center;
+}
+
+.mobile-ad .adsbygoogle {
+    width: 100%;
+    min-height: 100px;
+}
+
+
+/* =========================================================
+   9. FOOTER
 ========================================================= */
 
 footer {
@@ -383,7 +488,7 @@ footer {
 }
 
 footer .logo {
-    color: white;
+    color: #fff;
     display: inline-block;
     margin-bottom: 15px;
 }
@@ -411,9 +516,7 @@ footer a:not(.logo) {
     margin: 9px 0;
     color: #a3b0c3;
     font-size: 13px;
-    transition:
-        color var(--transition),
-        transform var(--transition);
+    transition: color var(--transition), transform var(--transition);
 }
 
 footer a:not(.logo):hover {
@@ -421,22 +524,18 @@ footer a:not(.logo):hover {
     transform: translateX(3px);
 }
 
-footer #contact a[href^="mailto:"] {
+footer a[href^="mailto:"] {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     overflow-wrap: anywhere;
 }
 
-footer #contact a[href^="mailto:"] svg {
+footer a[href^="mailto:"] svg {
     flex-shrink: 0;
 }
 
-footer #contact a[href^="mailto:"] span {
-    overflow-wrap: anywhere;
-}
-
-footer #contact p {
+footer p:has(> svg) {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -453,8 +552,35 @@ footer #contact p {
 
 
 /* =========================================================
-   9. TABLET
+   10. RESPONSIVE BREAKPOINTS
 ========================================================= */
+
+@media (max-width: 1300px) {
+    .details-layout {
+        display: block;
+    }
+
+    .side-ad {
+        display: none;
+    }
+
+    .details-layout .details-card {
+        max-width: 92%;
+        margin: 0 auto;
+    }
+
+    .mobile-ad {
+        display: block;
+    }
+	
+	.details-page.container {
+        width: min(1400px, 96%);
+    }
+
+    .mobile-ad {
+        display: block;
+    }
+}
 
 @media (max-width: 950px) {
     .navbar {
@@ -482,11 +608,6 @@ footer #contact p {
     }
 }
 
-
-/* =========================================================
-   10. MOBILE NAVIGATION
-========================================================= */
-
 @media (max-width: 780px) {
     .container {
         width: 92%;
@@ -512,7 +633,7 @@ footer #contact p {
         gap: 3px;
         padding: 12px 4% 17px;
         border-top: 1px solid var(--border);
-        background: #fff;
+        background: white;
         box-shadow: 0 14px 22px rgba(23, 45, 85, 0.09);
     }
 
@@ -537,8 +658,7 @@ footer #contact p {
 
     .details-card h1 {
         margin-bottom: 22px;
-        font-size: clamp(25px, 5.5vw, 33px);
-        letter-spacing: -0.5px;
+        font-size: clamp(24px, 5.5vw, 32px);
     }
 
     .details-card > img,
@@ -572,11 +692,6 @@ footer #contact p {
     }
 }
 
-
-/* =========================================================
-   11. SMALL MOBILE
-========================================================= */
-
 @media (max-width: 480px) {
     .container {
         width: 94%;
@@ -590,10 +705,6 @@ footer #contact p {
         font-size: 20px;
     }
 
-    .logo small {
-        font-size: 8px;
-    }
-
     .details-page {
         padding: 20px 0 35px;
     }
@@ -604,7 +715,7 @@ footer #contact p {
     }
 
     .details-card h1 {
-        font-size: 25px;
+        font-size: 24px;
         line-height: 1.4;
     }
 
@@ -646,28 +757,24 @@ footer #contact p {
     .copyright {
         font-size: 11px;
     }
-	
-	.cond h3 {
-		font-size: 19px;
-	}
-	
-	.cond h4{
-		font-size: 16px;
-	}
-	
-	.cond ul li {
-		font-size: 14px;
-		padding: 12px 0;
-	}
-	
-	.cond li a {
-		font-size: 15px;
-	}
+
+    .cond h3 {
+        font-size: 18px;
+    }
+
+    .cond h4 {
+        font-size: 15px;
+    }
+
+    .cond ul li {
+        font-size: 14px;
+        padding: 12px 14px;
+    }
 }
 
 
 /* =========================================================
-   12. REDUCED MOTION
+   11. REDUCED MOTION
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -679,147 +786,4 @@ footer #contact p {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
-}
-
-.cond {
-	margin: 12px 0;
-}
-
-.cond h3 {
-	border-bottom: 1px solid #eee;
-	padding: 5px 7px;
-}
-
-.cond h4 {
-	color: #245b8e;
-	font-size: 14px;
-	margin: 24px 0 14px;
-	padding: 10px 14px;
-	border-left: 4px solid #2874b9;
-	background: #f1f6fc;
-	border-radius: 5px;
-}
-
-.cond ul {
-	padding: 0;
-	margin: 10px 0;
-	list-style: none;
-}
-
-.cond ul li {
-	position: relative;
-	margin: 10px 0;
-	padding: 13px 16px;
-	background: white;
-	border: 1px solid #e8edf3;
-	border-radius: 9px;
-	transition: 0.25s;
-}
-
-.cond ul li:hover {
-	background: #f0f6fc;
-	border-color: #b8d4ed;
-	transition: translateX(-3px);
-}
-
-/* =====================================
-   DETAILS PAGE - AD LAYOUT
-===================================== */
-
-.details-page {
-    width: 100%;
-}
-
-.details-layout {
-    display: grid;
-    grid-template-columns: minmax(150px, 1fr) minmax(0, 920px) minmax(150px, 1fr);
-    align-items: start;
-    gap: 20px;
-    width: 100%;
-}
-
-.details-layout .details-card {
-    width: 100%;
-    min-width: 0;
-    margin: 0 auto;
-}
-
-/* Side advertisements */
-
-.side-ad {
-    min-width: 0;
-    text-align: center;
-	position: sticky;
-	z-index: 999;
-	top: 100px;
-}
-
-.ad-label {
-    margin-bottom: 8px;
-    color: #8a8a8a;
-    font-size: 12px;
-    text-align: center;
-}
-
-.side-ad .adsbygoogle {
-    width: 100%;
-    min-height: 250px;
-}
-
-/* Mobile advertisement */
-
-.mobile-ad {
-    display: none;
-    margin: 30px 0;
-    padding: 15px 0;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    text-align: center;
-}
-
-.mobile-ad .adsbygoogle {
-    width: 100%;
-    min-height: 100px;
-}
-
-
-/* =====================================
-   TABLET AND MOBILE
-===================================== */
-
-@media (max-width: 1299px) {
-
-    .details-layout {
-        display: block;
-    }
-
-    .side-ad {
-        display: none;
-    }
-
-    .details-layout .details-card {
-        max-width: 920px;
-        margin: 0 auto;
-    }
-
-    .mobile-ad {
-        display: block;
-    }
-}
-
-
-/* =====================================
-   WIDE SCREENS
-===================================== */
-
-@media (min-width: 1300px) {
-
-    .details-page.container {
-        width: min(1400px, 96%);
-    }
-
-    .mobile-ad {
-        display: none;
-    }
-
 }

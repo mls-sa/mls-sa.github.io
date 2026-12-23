@@ -50,7 +50,7 @@ a {
 .donne-card img {
 	border-radius: 15px;
 	width: 100%;
-	max-height: 150px;
+	min-height: 150px;
 }
 
 /* =========================
@@ -155,17 +155,6 @@ a {
     margin-bottom: 20px;
 }
 
-.hero h1 {
-    font-size: clamp(40px, 5vw, 65px);
-    line-height: 1.05;
-    margin-bottom: 22px;
-}
-
-.hero h1 span {
-    color: #55b9ff;
-    display: block;
-}
-
 .hero-text p {
     color: #d9e8f8;
     max-width: 600px;
@@ -194,8 +183,9 @@ a {
     background: white;
     color: #172033;
     padding: 35px;
+	border: 1px solid #ded7f3;
     border-radius: 20px;
-    box-shadow: 0 25px 70px rgba(0,0,0,0.25);
+    box-shadow: 0 12px 30px rgba(29, 16, 185, 0.08);
 }
 
 .hero-icon {
@@ -256,6 +246,7 @@ a {
 .search-box {
     background: white;
     padding: 20px;
+	border: 1px solid #eee;
     border-radius: 14px;
     box-shadow: 0 12px 40px rgba(20,40,80,0.12);
     display: grid;
@@ -304,6 +295,91 @@ a {
 
 
 /* =========================
+   SPLIT LAYOUT (MAIN LEFT / ASIDE RIGHT)
+========================= */
+
+main#decouvrir.container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 28px;
+    align-items: start;
+    margin-top: 24px;
+    margin-bottom: 40px;
+}
+
+.main-content {
+    min-width: 0;
+}
+
+.main-content .section-title {
+    margin-top: 0;
+}
+
+.donnes-grid > a {
+    min-width: 0;
+    display: block;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    position: sticky;
+    top: 95px;
+	margin-top: 111px;
+}
+
+.sidebar .hero-card {
+    padding: 26px;
+}
+
+.whatsapp-card {
+    background: #ffffff;
+    border: 1px solid #d7f3e3;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 12px 30px rgba(16, 185, 129, 0.08);
+	height: fit-content;
+}
+
+.whatsapp-card-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.whatsapp-card h4 {
+    font-size: 16px;
+    color: #172033;
+}
+
+.whatsapp-card p {
+    color: #667085;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.whatsapp-btn {
+    display: block;
+    text-align: center;
+    background: #16a34a;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 11px 16px;
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.whatsapp-btn:hover {
+    background: #15803d;
+    transform: translateY(-1px);
+}
+
+
+/* =========================
    Donnes
 ========================= */
 
@@ -334,7 +410,7 @@ a {
 
 .donnes-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
 	margin-bottom: 30px;
     gap: 20px;
 }
@@ -487,16 +563,7 @@ a {
    PAGINATION
 ========================= */
 
-.pagination {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    margin: 30px 0;
-}
-
-.pagination-btn,
-.pagination-page {
+.pagination-btn {
     border: 1px solid #ddd;
     background: #fff;
     color: #333;
@@ -506,35 +573,19 @@ a {
     transition: 0.2s;
 }
 
-.pagination-btn:hover,
-.pagination-page:hover {
+.pagination-btn:hover {
     background: #f1f5f9;
 }
 
-.pagination-page.active {
-    background: #2563eb;
-    color: white;
-    border-color: #2563eb;
-}
-
-.pagination-btn:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-.pagination-pages {
+.show-more-wrap {
     display: flex;
-    align-items: center;
     justify-content: center;
-    min-width: 80px;
-    padding: 9px 14px;
-    background: #fff;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    color: #333;
-    font-size: 14px;
-    font-weight: 600;
-    white-space: nowrap;
+    margin: 24px 0 36px;
+}
+
+.show-more-wrap .pagination-btn {
+    padding: 11px 24px;
+    font-weight: 700;
 }
 
 
@@ -636,6 +687,53 @@ footer #contact p {
    9. TABLET
 ========================================================= */
 
+@media (max-width: 1100px) {
+    main#decouvrir.container {
+        grid-template-columns: 1fr;
+    }
+	
+	.ad-banner-ins {
+        display: none;
+    }
+
+    .sidebar {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		margin: auto;
+        order: -1;
+        position: static;
+    }
+
+	.sidebar .ad-card {
+        order: 2;
+        grid-column: 1 / -1;
+    }
+
+    .sidebar .hero-card {
+        max-width: none;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-card {
+        max-width: 550px;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-btn {
+        grid-column: span 2;
+    }
+
+    .donnes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 950px) {
     .navbar {
         gap: 12px;
@@ -657,11 +755,6 @@ footer #contact p {
         gap: 28px;
     }
 }
-
-
-/* =========================================================
-   10. MOBILE NAVIGATION
-========================================================= */
 
 @media (max-width: 780px) {
     .container {
@@ -712,10 +805,34 @@ footer #contact p {
     }
 }
 
+@media (max-width: 650px) {
 
-/* =========================================================
-   11. SMALL MOBILE
-========================================================= */
+	.sidebar {
+		grid-template-columns: 1fr;
+	}
+
+    .search-box {
+        grid-template-columns: 1fr;
+    }
+
+    .search-btn {
+        grid-column: auto;
+    }
+
+    .donnes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        align-items: start;
+        gap: 15px;
+        flex-direction: column;
+    }
+}
 
 @media (max-width: 480px) {
     .container {
@@ -762,11 +879,6 @@ footer #contact p {
     }
 }
 
-
-/* =========================================================
-   12. REDUCED MOTION
-========================================================= */
-
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -777,62 +889,22 @@ footer #contact p {
         transition-duration: 0.01ms !important;
     }
 }
-/* =========================
-   RESPONSIVE
-========================= */
 
-@media (max-width: 900px) {
-
-    .hero-content {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-card {
-        max-width: 550px;
-    }
-
-    .search-box {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .search-btn {
-        grid-column: span 2;
-    }
-
-    .donnes-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.ad-slot {
+    margin: 20px auto;
 }
 
-@media (max-width: 650px) {
+.ad-banner-ins {
+    display: block;
+}
 
-    .hero {
-        padding: 60px 0;
-    }
+.ad-inline {
+    grid-column: 1 / -1;
+    margin: 20px 0;
+}
 
-    .hero h1 {
-        font-size: 42px;
-    }
-
-    .search-box {
-        grid-template-columns: 1fr;
-    }
-
-    .search-btn {
-        grid-column: auto;
-    }
-
-    .donnes-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-content {
-        grid-template-columns: 1fr;
-    }
-
-    .section-title {
-        align-items: start;
-        gap: 15px;
-        flex-direction: column;
-    }
+.ad-card {
+    padding: 14px;
+    margin-top: 20px;
+    overflow: hidden;
 }
