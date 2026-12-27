@@ -362,10 +362,23 @@ button:focus-visible {
 
 .details-layout {
     display: grid;
-    grid-template-columns: minmax(150px, 1fr) minmax(0, 920px) minmax(150px, 1fr);
+    grid-template-columns: minmax(160px, 240px) minmax(0, 920px) minmax(160px, 240px);
+    justify-content: center;
     align-items: start;
     gap: 20px;
     width: 100%;
+}
+
+.side-ad {
+    width: 100%;
+    min-height: 600px; /* tabqa misa7a farikha f l-janb */
+    position: sticky;
+    top: 100px;
+}
+
+.side-ad .adsbygoogle {
+    width: 100%;
+    min-height: 250px;
 }
 
 .details-layout .details-card {
@@ -374,24 +387,11 @@ button:focus-visible {
     margin: 0 auto;
 }
 
-.side-ad {
-    min-width: 0;
-    text-align: center;
-    position: sticky;
-    z-index: 900;
-    top: 100px;
-}
-
 .ad-label {
     margin-bottom: 8px;
     color: #8a8a8a;
     font-size: 12px;
     text-align: center;
-}
-
-.side-ad .adsbygoogle {
-    width: 100%;
-    min-height: 250px;
 }
 
 .mobile-ad {
@@ -404,8 +404,16 @@ button:focus-visible {
 }
 
 .mobile-ad .adsbygoogle {
+    display: block;
     width: 100%;
-    min-height: 100px;
+    min-height: 250px; /* tabqa misa7a farikha f l-mobile */
+}
+
+/* Mana3 ay script men ikhfa2 l-misa7a ila kanet unfilled */
+.side-ad ins[data-ad-status="unfilled"],
+.mobile-ad ins[data-ad-status="unfilled"] {
+    display: block !important;
+    visibility: hidden;
 }
 
 
