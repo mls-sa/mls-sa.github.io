@@ -277,7 +277,7 @@ button:focus-visible {
 }
 
 .info-box a:hover {
-    color: var(--primary-dark);
+    color: var(--primary);
     text-decoration: underline;
 }
 
@@ -325,7 +325,7 @@ button:focus-visible {
     border: 1px solid #e8edf3;
     border-radius: 10px;
     font-weight: 600;
-    color: var(--text);
+    color: var(--primary);
     transition: background var(--transition), border-color var(--transition), transform var(--transition);
 }
 
@@ -342,7 +342,7 @@ button:focus-visible {
 
 
 /* =========================================================
-   6. OTHER LINKS & BUTTONS
+   6. OTHER LINKS
 ========================================================= */
 
 .link {
@@ -355,67 +355,6 @@ button:focus-visible {
     color: var(--primary-dark);
     text-decoration: underline;
 }
-
-.btn-primary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 47px;
-    margin-top: 25px;
-    padding: 12px 24px;
-    border: 0;
-    border-radius: 11px;
-    background: var(--primary);
-    color: #fff;
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-    box-shadow: 0 5px 14px rgba(13, 110, 253, 0.18);
-    transition:
-        background var(--transition),
-        transform var(--transition),
-        box-shadow var(--transition);
-}
-
-.btn-primary:hover {
-    background: var(--primary-dark);
-    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.24);
-    transform: translateY(-2px);
-}
-
-
-/* =========================================================
-   7. NO RESULTS
-========================================================= */
-
-.no-results {
-    max-width: 700px;
-    margin: 75px auto;
-    padding: 45px 30px;
-    border: 1px solid var(--border);
-    border-radius: 22px;
-    background: var(--white);
-    text-align: center;
-    box-shadow: var(--shadow);
-}
-
-.no-results div {
-    margin-bottom: 15px;
-    font-size: 42px;
-}
-
-.no-results h2 {
-    margin-bottom: 12px;
-    color: var(--text);
-    font-size: 25px;
-}
-
-.no-results p {
-    color: var(--text-muted);
-    font-size: 14px;
-}
-
 
 /* =========================================================
    8. AD LAYOUT

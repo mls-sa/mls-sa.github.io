@@ -2,6 +2,7 @@
    CHARGER LES DONNÉES JSON
 ========================= */
 document.addEventListener("selectstart", function (e) { e.preventDefault(); });
+document.getElementById("showMoreWrap").style.display = "none";
 
 const container = document.getElementById("donnesContainer");
 const STEP = 20;
@@ -9,6 +10,59 @@ let visibleCount = STEP;
 
 let currentdata = [];
 let listData = [];
+let domItems = [];
+let isDomFallback = false;
+
+function extractDataFromDom() {
+    if (!container) return [];
+
+    const anchors = Array.from(container.querySelectorAll(":scope > a"));
+    return anchors.map((anchor) => {
+        const titleEl = anchor.querySelector("h3");
+        const uniEl = anchor.querySelector(".university");
+        const locEl = anchor.querySelector(".location");
+
+        return {
+            element: anchor,
+            url: anchor.getAttribute("href") || "",
+            title: (anchor.getAttribute("title") || (titleEl ? titleEl.textContent : "") || "").trim(),
+            filter_university: (anchor.dataset.university || "").trim(),
+            filter_ville: (anchor.dataset.city || anchor.dataset.ville || "").trim(),
+            university: uniEl ? uniEl.textContent.trim() : "",
+            ville: locEl ? locEl.textContent.trim() : ""
+        };
+    });
+}
+
+function renderDomItems(items, options = {}) {
+    const { append = false, startIndex = 0 } = options;
+    currentdata = items;
+
+    const lenmastEl = document.getElementById("lenmast");
+    if (lenmastEl) {
+        lenmastEl.textContent = currentdata.length;
+    }
+
+    const matchedSet = new Set(currentdata.slice(0, visibleCount).map((item) => item.element));
+
+    if (!append) {
+        domItems.forEach((item) => {
+            if (!item.element) return;
+            item.element.style.display = matchedSet.has(item.element) ? "" : "none";
+        });
+    } else {
+        currentdata.slice(startIndex, visibleCount).forEach((item) => {
+            if (item.element) item.element.style.display = "";
+        });
+    }
+
+    const adSlot = document.getElementById("inlineAdSlot");
+    if (adSlot) adSlot.remove();
+    insertInlineAdAfter(3);
+
+    updateResultCount(currentdata.length);
+    updateShowMoreButton();
+}
 
 async function loadData() {
     try {
@@ -20,6 +74,7 @@ async function loadData() {
 
         const data = await response.json();
         listData = data.dataClass || [];
+        isDomFallback = false;
         currentdata = listData;
 
         const lenmastEl = document.getElementById("lenmast");
@@ -27,7 +82,6 @@ async function loadData() {
             lenmastEl.textContent = currentdata.length;
         }
 
-        // إذا لم تكن هناك بطاقات مسبقة في HTML، اعرض الدفعة الأولى
         if (container && container.children.length === 0) {
             displayData(listData);
         } else {
@@ -36,6 +90,17 @@ async function loadData() {
         }
     } catch (error) {
         console.error(error);
+
+        // Fallback: استخراج البيانات من HTML الموجود مسبقاً في الصفحة
+        domItems = extractDataFromDom();
+
+        if (domItems.length > 0) {
+            isDomFallback = true;
+            listData = domItems;
+            visibleCount = STEP;
+            renderDomItems(domItems);
+            return;
+        }
 
         const noResults = document.getElementById("noResults");
         if (noResults && container && container.children.length === 0) {
@@ -54,6 +119,11 @@ async function loadData() {
 ========================= */
 
 function displayData(str, options = {}) {
+    if (isDomFallback) {
+        renderDomItems(str, options);
+        return;
+    }
+
     const { append = false, startIndex = 0 } = options;
     currentdata = str;
 
@@ -124,7 +194,6 @@ function displayData(str, options = {}) {
         container.appendChild(card);
     });
 
-    // إخراج الاستدعاء خارج forEach ليُنفذ مرة واحدة فقط
     insertInlineAdAfter(3);
 
     updateResultCount(currentdata.length);
@@ -138,8 +207,10 @@ function displayData(str, options = {}) {
 function insertInlineAdAfter(indexAfter = 3) {
     if (!container || document.getElementById("inlineAdSlot")) return;
 
-    const cards = container.querySelectorAll(":scope > a");
-    if (cards.length <= indexAfter) return;
+    const visibleCards = Array.from(container.querySelectorAll(":scope > a")).filter(
+        (el) => el.style.display !== "none"
+    );
+    if (visibleCards.length <= indexAfter) return;
 
     const adBox = document.createElement("div");
     adBox.id = "inlineAdSlot";
@@ -153,7 +224,7 @@ function insertInlineAdAfter(indexAfter = 3) {
              data-full-width-responsive="true"></ins>
     `;
 
-    cards[indexAfter].insertAdjacentElement("afterend", adBox);
+    visibleCards[indexAfter].insertAdjacentElement("afterend", adBox);
 
     try {
         (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -202,7 +273,9 @@ function filterDonne() {
     const universityValue = universityFilter ? universityFilter.value : "";
     const cityValue = cityFilter ? cityFilter.value : "";
 
-    const filtered = listData.filter((dataClass) => {
+    const sourceData = isDomFallback ? domItems : listData;
+
+    const filtered = sourceData.filter((dataClass) => {
         const title = (dataClass.title || "").toLowerCase();
         const matchesSearch = title.includes(searchValue);
         const matchesUniversity = universityValue === "" || dataClass.filter_university === universityValue;
@@ -275,7 +348,13 @@ function updateShowMoreButton() {
 function showMore() {
     const previousCount = Math.max(
         visibleCount,
-        container ? container.querySelectorAll(":scope > a").length : 0
+        isDomFallback
+            ? container
+                ? Array.from(container.querySelectorAll(":scope > a")).filter((el) => el.style.display !== "none").length
+                : 0
+            : container
+                ? container.querySelectorAll(":scope > a").length
+                : 0
     );
     visibleCount = Math.min(previousCount + STEP, currentdata.length);
     displayData(currentdata, { append: true, startIndex: previousCount });

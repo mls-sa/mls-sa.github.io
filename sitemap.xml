@@ -2,19 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
      <url>
          <loc>https://www.alcampus-maroc.com/</loc>
-         <lastmod>2026-12-24</lastmod>
+         <lastmod>2026-12-27</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/</loc>
-         <lastmod>2026-12-24</lastmod>
+         <lastmod>2026-12-26</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/appel-a-candidature-acaps-recrutement-dun-controleur-de-gestion-confirme.html</loc>
          <lastmod>2026-12-23</lastmod>
      </url>
      <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/assistante-technico-commerciale-fh.html</loc>
+         <lastmod>2026-12-27</lastmod>
+     </url>
+     <url>
          <loc>https://www.alcampus-maroc.com/concours/page/bricoma-recrute-12-profils-a-casablanca-et-bouskoura.html</loc>
          <lastmod>2026-12-24</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/commercial-avec-primes-deplafonnees-secteur-des-telecoms.html</loc>
+         <lastmod>2026-12-26</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/commercial-terrain-b2b.html</loc>
+         <lastmod>2026-12-26</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/concours-atlas-multiservices-royal-air-maroc-recrutement-de-10-agents-financiers.html</loc>
@@ -27,6 +39,10 @@
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/concours_pour_le_recrutement_de_300_attaches_judiciaires.html</loc>
          <lastmod>2026-12-22</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/contremaitre-de-production-hf-colorado.html</loc>
+         <lastmod>2026-12-25</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/dessinateur-en-fabrication-metallique-et-mecanique.html</loc>
@@ -69,8 +85,16 @@
          <lastmod>2026-12-17</lastmod>
      </url>
      <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/superviseur-de-centre-hf.html</loc>
+         <lastmod>2026-12-26</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/conditions/</loc>
+         <lastmod>2026-12-17</lastmod>
+     </url>
+     <url>
          <loc>https://www.alcampus-maroc.com/licence/</loc>
-         <lastmod>2026-12-24</lastmod>
+         <lastmod>2026-12-26</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/licence/page/feg-beni-mellal-resultats-definitifs-concours-dacces-aux-licences-dexcellence-2026-2027.html</loc>
@@ -110,7 +134,7 @@
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/master/</loc>
-         <lastmod>2026-12-24</lastmod>
+         <lastmod>2026-12-27</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/master/page/master-feg-fes-resultats-definitifs-2026-2027.html</loc>
@@ -119,6 +143,22 @@
      <url>
          <loc>https://www.alcampus-maroc.com/master/page/master-feg-nador-resultats-definitifs-2026-2027.html</loc>
          <lastmod>2026-12-17</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/master/page/master-fse-rabat-2026-2027.html</loc>
+         <lastmod>2026-12-27</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/master/page/resultats-definitifs-master-ens-casablanca-2026-2027.html</loc>
+         <lastmod>2026-12-26</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/master/page/resultats-definitifs-master-ensam-rabat-2026-2027.html</loc>
+         <lastmod>2026-12-27</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/master/page/resultats-definitifs-master-esef-berrechid-2026-2027.html</loc>
+         <lastmod>2026-12-26</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/master/page/resultats-definitifs-master-feg-beni-mellal-2026-2027.html</loc>
@@ -145,7 +185,15 @@
          <lastmod>2026-12-17</lastmod>
      </url>
      <url>
+         <loc>https://www.alcampus-maroc.com/master/page/resultats-preselection-master-fse-rabat-2026-2027.html</loc>
+         <lastmod>2026-12-27</lastmod>
+     </url>
+     <url>
          <loc>https://www.alcampus-maroc.com/master/page/resultats-preselection-master-fsjes-sale-2026-2027.html</loc>
+         <lastmod>2026-12-17</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/politique/</loc>
          <lastmod>2026-12-17</lastmod>
      </url>
 </urlset>
