@@ -2,6 +2,32 @@
     "key": "m",
     "dataClass": [
         {
+            "title": "Résultats Définitifs Master ESEF El Jadida 2026-2027",
+            "dire": "ltr",
+            "ville": "El Jadida",
+            "filter_ville": "El Jadida",
+            "university": "ESEF",
+            "filter_university": "ESEF",
+            "public": "30/12/2026",
+            "limite_ins": "Définitifs",
+            "title_sec": "Résultats de définitifs",
+            "img": "ima/ESEF_El_Jadida.png",
+            "url": "page/resultats-definitifs-master-esef-el-jadida-2026-2027.html"
+        },
+        {
+            "title": "Résultats Présélection Master ESEF 2026-2027",
+            "dire": "ltr",
+            "ville": "Berrechid",
+            "filter_ville": "Berrechid",
+            "university": "ESEF",
+            "filter_university": "ESEF",
+            "public": "30/12/2026",
+            "limite_ins": "Présélection",
+            "title_sec": "Résultats de présélection",
+            "img": "ima/un1_esef.png",
+            "url": "page/resultats-preselection-master-esef-2026-2027.html"
+        },
+        {
             "title": "Résultats Présélection Master FSE Rabat 2026-2027",
             "dire": "ltr",
             "ville": "Rabat",
