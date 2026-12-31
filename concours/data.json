@@ -9,8 +9,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "26/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/concentrix.jpeg",
             "url": "page/commercial-avec-primes-deplafonnees-secteur-des-telecoms.html"
         },
@@ -22,8 +22,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "26/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/safe_pack.jpeg",
             "url": "page/assistante-technico-commerciale-fh.html"
         },
@@ -35,8 +35,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "26/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/kartner_invest.jpeg",
             "url": "page/superviseur-de-centre-hf.html"
         },
@@ -48,8 +48,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "26/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/ivy.jpeg",
             "url": "page/commercial-terrain-b2b.html"
         },
@@ -61,8 +61,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "25/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/colorado.jpeg",
             "url": "page/contremaitre-de-production-hf-colorado.html"
         },
@@ -74,8 +74,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "24/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/tectra.jpeg",
             "url": "page/dessinateur-en-fabrication-metallique-et-mecanique.html"
         },
@@ -87,8 +87,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "23/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/bricoma.webp",
             "url": "page/bricoma-recrute-12-profils-a-casablanca-et-bouskoura.html"
         },
@@ -192,7 +192,7 @@
             "filter_university": "Concours de Recrutement",
             "public": "11/12/2026",
             "limite_ins": "Concours",
-            "title_sec": "",
+            "title_sec": "Conditions et modalités de candidature",
             "img": "ima/taalim.jpeg",
             "url": "page/resultats_de_la_preselection_pour_le_concours_des_cadres_judiciaires_2026.html"
         },
@@ -204,8 +204,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "09/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/anapec.jpeg",
             "url": "page/offre-demploi-chargee-evenementiel.html"
         },
@@ -217,8 +217,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "09/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/anapec.jpeg",
             "url": "page/recrutement-de-40-agents-de-securite.html"
         },
@@ -230,8 +230,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "09/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/anapec.jpeg",
             "url": "page/recrutement-daides-soignants.html"
         },
@@ -243,8 +243,8 @@
             "university": "Offres d'Emploi",
             "filter_university": "Offres d'Emploi",
             "public": "09/12/2026",
-            "limite_ins": "Recrutement",
-            "title_sec": "",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
             "img": "ima/anapec.jpeg",
             "url": "page/recrutement-dune-agent-de-saisie-et-de-facturation.html"
         },
@@ -257,7 +257,7 @@
             "filter_university": "Concours de Recrutement",
             "public": "08/12/2026",
             "limite_ins": "Concours",
-            "title_sec": "",
+            "title_sec": "Conditions et modalités de candidature",
             "img": "ima/hirafi_maroc.jpeg",
             "url": "page/recrutement-dun-administrateur-de-2e-grade-a-la-maison-de-lartisan.html"
         }

@@ -50,7 +50,7 @@ a {
 .donne-card img {
 	border-radius: 15px;
 	width: 100%;
-	min-height: 150px;
+	height: 200px;
 }
 
 /* =========================
@@ -476,6 +476,26 @@ main#decouvrir.container {
     color: #7852d6;
 }
 
+.Concours {
+    background: #e8f1ff;
+    color: #3269c8;
+}
+
+.Emploi {
+    background: #e6f7ed;
+    color: #21834d;
+}
+
+.Stage {
+    background: #e5f7fa;
+    color: #168397;
+}
+
+.International {
+    background: #fceafa;
+    color: #b4439b;
+}
+
 .Result {
 	font-size: 11px;
 	color: #b7791f;
@@ -496,7 +516,7 @@ main#decouvrir.container {
 }
 
 .donne-card h3 {
-	min-height: 42px;
+	height: 42px;
     font-size: 18px;
     line-height: 1.3;
     margin-bottom: 8px;
