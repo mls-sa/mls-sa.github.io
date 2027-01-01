@@ -2,7 +2,6 @@
    CHARGER LES DONNÉES JSON
 ========================= */
 document.addEventListener("selectstart", function (e) { e.preventDefault(); });
-document.getElementById("showMoreWrap").style.display = "none";
 
 const container = document.getElementById("donnesContainer");
 const STEP = 20;

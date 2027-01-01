@@ -2,15 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
      <url>
          <loc>https://www.alcampus-maroc.com/</loc>
-         <lastmod>2026-12-31</lastmod>
+         <lastmod>2027-01-01</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/</loc>
-         <lastmod>2026-12-31</lastmod>
+         <lastmod>2027-01-01</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/appel-a-candidature-acaps-recrutement-dun-controleur-de-gestion-confirme.html</loc>
          <lastmod>2026-12-31</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/assistante-administrative-et-commerciale.html</loc>
+         <lastmod>2027-01-01</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/assistante-technico-commerciale-fh.html</loc>
@@ -63,6 +67,10 @@
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/offre-demploi-chargee-evenementiel.html</loc>
          <lastmod>2026-12-29</lastmod>
+     </url>
+     <url>
+         <loc>https://www.alcampus-maroc.com/concours/page/recrutement-chef-comptable-senior-et-acheteur-industriel.html</loc>
+         <lastmod>2027-01-01</lastmod>
      </url>
      <url>
          <loc>https://www.alcampus-maroc.com/concours/page/recrutement-daides-soignants.html</loc>

@@ -597,6 +597,10 @@ main#decouvrir.container {
     background: #f1f5f9;
 }
 
+#showMoreWrap {
+	display: none;
+}
+
 .show-more-wrap {
     display: flex;
     justify-content: center;

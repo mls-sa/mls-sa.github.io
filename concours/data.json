@@ -2,6 +2,32 @@
     "key": "c",
     "dataClass": [
         {
+            "title": "Assistante Administrative et Commerciale",
+            "dire": "ltr",
+            "ville": "Marrakech",
+            "filter_ville": "Marrakech",
+            "university": "Offres d'Emploi",
+            "filter_university": "Offres d'Emploi",
+            "public": "01/01/2027",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
+            "img": "ima/sdk-word.jpeg",
+            "url": "page/assistante-administrative-et-commerciale.html"
+        },
+		{
+            "title": "Recrutement : Chef Comptable Senior et Acheteur Industriel",
+            "dire": "ltr",
+            "ville": "Casablanca",
+            "filter_ville": "Casablanca",
+            "university": "Offres d'Emploi",
+            "filter_university": "Offres d'Emploi",
+            "public": "01/01/2027",
+            "limite_ins": "Emploi",
+            "title_sec": "Poste et conditions d'emploi",
+            "img": "ima/sdk-word.jpeg",
+            "url": "page/recrutement-chef-comptable-senior-et-acheteur-industriel.html"
+        },
+        {
             "title": "Commercial avec Primes Déplafonnées – Secteur des Télécoms",
             "dire": "ltr",
             "ville": "Fès",
