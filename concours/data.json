@@ -2,6 +2,32 @@
     "key": "c",
     "dataClass": [
         {
+            "title": "مباراة توظيف 25 مفتشاً للمالية",
+            "dire": "rtl",
+            "ville": "Rabat",
+            "filter_ville": "Rabat",
+            "university": "Concours de Recrutement",
+            "filter_university": "Concours de Recrutement",
+            "public": "02/01/2027",
+            "limite_ins": "13/01/2027",
+            "title_sec": "Date limite d'inscription: 2027-01-13",
+            "img": "ima/eco-finance.jpeg",
+            "url": "page/concours-de-recrutement-de-25-inspecteurs-des-finances.html"
+        },
+        {
+            "title": "مباراة توظيف 100 مساعد إداري للمالية من الدرجة الثانية",
+            "dire": "rtl",
+            "ville": "Rabat (et autres villes le cas échéant)",
+            "filter_ville": "all",
+            "university": "Concours de Recrutement",
+            "filter_university": "Concours de Recrutement",
+            "public": "02/01/2027",
+            "limite_ins": "14/01/2027",
+            "title_sec": "Date limite d'inscription: 2027-01-14",
+            "img": "ima/eco-finance.jpeg",
+            "url": "page/concours-de-recrutement-de-100-assistants-administratifs-des-finances-de-2e-grade.html"
+        },
+        {
             "title": "مباراة مهنية 2027: التعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي (6000 منصب)",
             "dire": "rtl",
             "ville": "Toutes les régions",
